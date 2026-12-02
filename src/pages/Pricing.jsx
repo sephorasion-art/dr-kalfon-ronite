@@ -7,31 +7,31 @@ import { useLang } from "@/lib/LanguageContext";
 
 const pricingData = {
   fr: {
-    label: "Tarifs",
-    title: "Nos Tarifs",
-    first: { title: "Première Consultation", price: "590 ₪", duration: "2h", includes: ["Bilan complet personnalisé : analyse de votre profil biologique, antécédents médicaux et objectifs", "Programme de soin sur mesure : protocole nutritionnel et/ou luxopuncture adapté à votre métabolisme", "Évaluation des interactions médicamenteuses et besoins spécifiques", "Plan d'action détaillé avec recommandations précises"] },
-    followup: { title: "Consultation de Suivi", price: "330 ₪", duration: "1h", includes: ["Évaluation de votre progression et des résultats obtenus", "Ajustement du protocole en cours selon votre évolution", "Séance de luxopuncture si nécessaire", "Accompagnement continu et conseils personnalisés"] },
+    label: "Consultation",
+    title: "Consultation",
+    first: { title: "Première Consultation", duration: "2h", includes: ["Bilan complet personnalisé : analyse de votre profil biologique, antécédents médicaux et objectifs", "Programme de soin sur mesure : protocole nutritionnel et/ou luxopuncture adapté à votre métabolisme", "Évaluation des interactions médicamenteuses et besoins spécifiques", "Plan d'action détaillé avec recommandations précises"] },
+    followup: { title: "Consultation de Suivi", duration: "1h", includes: ["Évaluation de votre progression et des résultats obtenus", "Ajustement du protocole en cours selon votre évolution", "Séance de luxopuncture si nécessaire", "Accompagnement continu et conseils personnalisés"] },
     cta: "Prendre Rendez-vous",
   },
   en: {
-    label: "Pricing",
-    title: "Our Pricing",
-    first: { title: "First Consultation", price: "590 ₪", duration: "2h", includes: ["Complete personalized assessment: analysis of your biological profile, medical history and goals", "Tailored care program: nutritional and/or luxopuncture protocol adapted to your metabolism", "Evaluation of drug interactions and specific needs", "Detailed action plan with precise recommendations"] },
-    followup: { title: "Follow-up Consultation", price: "330 ₪", duration: "1h", includes: ["Evaluation of your progress and results achieved", "Adjustment of the current protocol based on your evolution", "Luxopuncture session if needed", "Continuous support and personalized advice"] },
+    label: "Consultation",
+    title: "Consultation",
+    first: { title: "First Consultation", duration: "2h", includes: ["Complete personalized assessment: analysis of your biological profile, medical history and goals", "Tailored care program: nutritional and/or luxopuncture protocol adapted to your metabolism", "Evaluation of drug interactions and specific needs", "Detailed action plan with precise recommendations"] },
+    followup: { title: "Follow-up Consultation", duration: "1h", includes: ["Evaluation of your progress and results achieved", "Adjustment of the current protocol based on your evolution", "Luxopuncture session if needed", "Continuous support and personalized advice"] },
     cta: "Book an Appointment",
   },
   he: {
-    label: "תמחור",
-    title: "המחירים שלנו",
-    first: { title: "ייעוץ ראשון", price: "590 ₪", duration: "שעתיים", includes: ["הערכה מקיפה ואישית: ניתוח הפרופיל הביולוגי, ההיסטוריה הרפואית והמטרות שלכם", "תוכנית טיפול מותאמת אישית: פרוטוקול תזונתי ו/או לוקסופונקטורה מותאם לחילוף החומרים שלכם", "הערכת אינטראקציות תרופתיות וצרכים ספציפיים", "תוכנית פעולה מפורטת עם המלצות מדויקות"] },
-    followup: { title: "ייעוץ המשך", price: "330 ₪", duration: "שעה", includes: ["הערכת ההתקדמות והתוצאות שהושגו", "התאמת הפרוטוקול הנוכחי לפי ההתפתחות שלכם", "סשן לוקסופונקטורה במידת הצורך", "ליווי מתמשך וייעוץ אישי"] },
+    label: "ייעוץ",
+    title: "ייעוץ",
+    first: { title: "ייעוץ ראשון", duration: "שעתיים", includes: ["הערכה מקיפה ואישית: ניתוח הפרופיל הביולוגי, ההיסטוריה הרפואית והמטרות שלכם", "תוכנית טיפול מותאמת אישית: פרוטוקול תזונתי ו/או לוקסופונקטורה מותאם לחילוף החומרים שלכם", "הערכת אינטראקציות תרופתיות וצרכים ספציפיים", "תוכנית פעולה מפורטת עם המלצות מדויקות"] },
+    followup: { title: "ייעוץ המשך", duration: "שעה", includes: ["הערכת ההתקדמות והתוצאות שהושגו", "התאמת הפרוטוקול הנוכחי לפי ההתפתחות שלכם", "סשן לוקסופונקטורה במידת הצורך", "ליווי מתמשך וייעוץ אישי"] },
     cta: "קביעת תור",
   },
   ru: {
-    label: "Стоимость",
-    title: "Наши тарифы",
-    first: { title: "Первая консультация", price: "590 ₪", duration: "2 часа", includes: ["Полная персональная оценка: анализ вашего биологического профиля, медицинской истории и целей", "Индивидуальная программа: нутрициологический и/или люксопунктурный протокол, адаптированный к вашему метаболизму", "Оценка лекарственных взаимодействий и специфических потребностей", "Подробный план действий с точными рекомендациями"] },
-    followup: { title: "Консультация по наблюдению", price: "330 ₪", duration: "1 час", includes: ["Оценка вашего прогресса и достигнутых результатов", "Корректировка текущего протокола по вашей эволюции", "Сеанс люксопунктуры при необходимости", "Непрерывное сопровождение и персональные советы"] },
+    label: "Консультация",
+    title: "Консультация",
+    first: { title: "Первая консультация", duration: "2 часа", includes: ["Полная персональная оценка: анализ вашего биологического профиля, медицинской истории и целей", "Индивидуальная программа: нутрициологический и/или люксопунктурный протокол, адаптированный к вашему метаболизму", "Оценка лекарственных взаимодействий и специфических потребностей", "Подробный план действий с точными рекомендациями"] },
+    followup: { title: "Консультация по наблюдению", duration: "1 час", includes: ["Оценка вашего прогресса и достигнутых результатов", "Корректировка текущего протокола по вашей эволюции", "Сеанс люксопунктуры при необходимости", "Непрерывное сопровождение и персональные советы"] },
     cta: "Записаться",
   },
 };
@@ -94,9 +94,9 @@ export default function Pricing() {
             className="bg-card rounded-3xl border border-border shadow-lg overflow-hidden"
           >
             <div className="bg-primary px-8 py-10 text-center">
-              <div className="text-5xl font-bold text-white mb-2">
-                {active === "first" ? d.first.price : d.followup.price}
-              </div>
+              <h2 className="text-2xl font-bold text-primary-foreground mb-2">
+                {active === "first" ? d.first.title : d.followup.title}
+              </h2>
               <div className="flex items-center justify-center gap-2 text-primary-foreground/80 text-sm">
                 <Clock className="w-4 h-4" />
                 {active === "first" ? d.first.duration : d.followup.duration}

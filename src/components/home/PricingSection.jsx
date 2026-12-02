@@ -7,27 +7,27 @@ import { useLang } from "@/lib/LanguageContext";
 
 const pricingData = {
   fr: {
-    badge: "Tarifs",
-    first: { title: "Première Consultation", price: "590 ₪", duration: "1h30", includes: ["Bilan complet personnalisé", "Programme de soin sur mesure", "Accès au suivi et protocole de soin"] },
-    followup: { title: "Consultation de Suivi", price: "300 ₪", note: "Séance plus courte, ajustement du protocole en cours." },
+    badge: "Consultation",
+    first: { title: "Première Consultation", duration: "1h30", includes: ["Bilan complet personnalisé", "Programme de soin sur mesure", "Accès au suivi et protocole de soin"] },
+    followup: { title: "Consultation de Suivi", note: "Séance plus courte, ajustement du protocole en cours." },
     cta: "Prendre Rendez-vous",
   },
   en: {
-    badge: "Pricing",
-    first: { title: "First Consultation", price: "590 ₪", duration: "1h30", includes: ["Complete personalized assessment", "Tailored care program", "Access to follow-up & care protocol"] },
-    followup: { title: "Follow-up Consultation", price: "300 ₪", note: "Shorter session, protocol adjustment in progress." },
+    badge: "Consultation",
+    first: { title: "First Consultation", duration: "1h30", includes: ["Complete personalized assessment", "Tailored care program", "Access to follow-up & care protocol"] },
+    followup: { title: "Follow-up Consultation", note: "Shorter session, protocol adjustment in progress." },
     cta: "Book an Appointment",
   },
   he: {
-    badge: "תמחור",
-    first: { title: "ייעוץ ראשון", price: "590 ₪", duration: "שעה וחצי", includes: ["הערכה מקיפה ואישית", "תוכנית טיפול מותאמת אישית", "גישה למעקב ופרוטוקול טיפול"] },
-    followup: { title: "ייעוץ המשך", price: "300 ₪", note: "פגישה קצרה יותר, התאמת הפרוטוקול." },
+    badge: "ייעוץ",
+    first: { title: "ייעוץ ראשון", duration: "שעה וחצי", includes: ["הערכה מקיפה ואישית", "תוכנית טיפול מותאמת אישית", "גישה למעקב ופרוטוקול טיפול"] },
+    followup: { title: "ייעוץ המשך", note: "פגישה קצרה יותר, התאמת הפרוטוקול." },
     cta: "קביעת תור",
   },
   ru: {
-    badge: "Стоимость",
-    first: { title: "Первая консультация", price: "590 ₪", duration: "1ч 30мин", includes: ["Полная персональная оценка", "Индивидуальная программа лечения", "Доступ к наблюдению и протоколу"] },
-    followup: { title: "Консультация по наблюдению", price: "300 ₪", note: "Более короткий сеанс, корректировка протокола." },
+    badge: "Консультация",
+    first: { title: "Первая консультация", duration: "1ч 30мин", includes: ["Полная персональная оценка", "Индивидуальная программа лечения", "Доступ к наблюдению и протоколу"] },
+    followup: { title: "Консультация по наблюдению", note: "Более короткий сеанс, корректировка протокола." },
     cta: "Записаться",
   },
 };
@@ -83,9 +83,9 @@ export default function PricingSection() {
           className="bg-card rounded-3xl border border-border shadow-lg overflow-hidden"
         >
           <div className="bg-primary px-8 py-10 text-center">
-            <div className="text-5xl font-bold text-white mb-2">
-              {active === "first" ? d.first.price : d.followup.price}
-            </div>
+            <h2 className="text-2xl font-bold text-primary-foreground mb-2">
+              {active === "first" ? d.first.title : d.followup.title}
+            </h2>
             {active === "first" && (
               <div className="flex items-center justify-center gap-2 text-primary-foreground/80 text-sm">
                 <Clock className="w-4 h-4" />
