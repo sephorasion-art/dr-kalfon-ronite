@@ -11,7 +11,7 @@ export const translations = {
       about: "À Propos",
       contact: "Contact",
       rdv: "Prendre RDV",
-      pricing: "Tarifs",
+      pricing: "Consultation",
     },
     hero: {
       badge: "Docteur en Pharmacie",
@@ -226,7 +226,7 @@ export const translations = {
       about: "About",
       contact: "Contact",
       rdv: "Book Appointment",
-      pricing: "Pricing",
+      pricing: "Consultation",
     },
     hero: {
       badge: "Doctor of Pharmacy",
@@ -441,7 +441,7 @@ export const translations = {
       about: "אודות",
       contact: "צור קשר",
       rdv: "קביעת תור",
-      pricing: "תמחור",
+      pricing: "ייעוץ",
     },
     hero: {
       badge: "דוקטור לפרמקולוגיה",
@@ -656,7 +656,7 @@ export const translations = {
       about: "О нас",
       contact: "Контакты",
       rdv: "Записаться",
-      pricing: "Тарифы",
+      pricing: "Консультация",
     },
     hero: {
       badge: "Доктор фармации",
